@@ -29,9 +29,6 @@ This case was designed in Fusion 360. The case & PCB are held together by M3 Scr
 
 </div>
 
-# Firmware
-The firmware is written in C++ and will be edited/deployed from Arduino IDE.
-
 ## Bill of Materials (BOM)
 
 | Sr. No. | Item | Unit Price | Link |
